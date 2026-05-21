@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Harbor Studio</title>
+  <meta name="description" content="一个用于 GitHub Pages 的静态展示站点模板，适合绑定二级域名快速上线。">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top">North Harbor</a>
+      <nav class="site-nav">
+        <a href="#about">简介</a>
+        <a href="#services">服务</a>
+        <a href="#works">案例</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub Pages Subdomain Ready</p>
+          <h1>一个能直接挂到二级域名上的展示页模板</h1>
+          <p class="hero-text">
+            适合个人主页、工作室官网、产品落地页。页面为纯静态结构，上传到 GitHub 后即可启用 Pages，后续只要绑定 DNS 就能接入你的二级域名。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">开始使用</a>
+            <a class="button button-secondary" href="#works">查看样式</a>
+          </div>
+          <ul class="hero-metrics">
+            <li>
+              <strong>100%</strong>
+              <span>静态托管</span>
+            </li>
+            <li>
+              <strong>0</strong>
+              <span>构建依赖</span>
+            </li>
+            <li>
+              <strong>5 min</strong>
+              <span>快速上线</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <div class="status-row">
+            <span class="dot"></span>
+            <span>Live Preview</span>
+          </div>
+          <div class="domain-preview">
+            <span>https://</span>
+            <strong>site.example.com</strong>
+          </div>
+          <div class="card-grid">
+            <article>
+              <span>01</span>
+              <h2>上传仓库</h2>
+              <p>把当前文件推到 GitHub 仓库。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h2>开启 Pages</h2>
+              <p>使用 main 分支根目录作为发布源。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h2>绑定域名</h2>
+              <p>配置 CNAME 记录指向 GitHub Pages。</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h2>正式访问</h2>
+              <p>通过你的二级域名打开站点。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>为 GitHub Pages 做过针对性优化</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>轻量部署</h3>
+            <p>没有打包工具，没有服务器依赖，仓库内容就是最终站点内容。</p>
+          </article>
+          <article>
+            <h3>可直接改文案</h3>
+            <p>文本、颜色、卡片布局都在几个文件里，适合后续自行修改。</p>
+          </article>
+          <article>
+            <h3>支持自定义域名</h3>
+            <p>预留了二级域名绑定说明，替换为你的真实域名即可上线。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-accent" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>你可以把它改造成这些页面</h2>
+        </div>
+        <div class="service-list">
+          <article>
+            <h3>个人主页</h3>
+            <p>展示简介、作品、社交链接、联系方式。</p>
+          </article>
+          <article>
+            <h3>工作室官网</h3>
+            <p>展示服务方向、合作流程和过往案例。</p>
+          </article>
+          <article>
+            <h3>产品落地页</h3>
+            <p>用于快速说明产品能力、亮点和购买入口。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="works">
+        <div class="section-heading">
+          <p class="eyebrow">Highlights</p>
+          <h2>页面展示效果</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card work-card-tall">
+            <p>Editorial Layout</p>
+            <h3>大标题配高对比配色，适合品牌展示。</h3>
+          </article>
+          <article class="work-card">
+            <p>Structured Content</p>
+            <h3>分区清晰，适合后续继续扩展。</h3>
+          </article>
+          <article class="work-card">
+            <p>Mobile Ready</p>
+            <h3>移动端自动调整布局，不需要额外适配。</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>替换这里的内容，就能变成你自己的站点</h2>
+        </div>
+        <form class="contact-card" id="demo-form">
+          <label>
+            名称
+            <input type="text" name="name" placeholder="你的名字或品牌名">
+          </label>
+          <label>
+            邮箱
+            <input type="email" name="email" placeholder="name@example.com">
+          </label>
+          <label>
+            需求
+            <textarea name="message" rows="4" placeholder="这里可以改成你的简介、服务说明或联系方式"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">提交演示</button>
+          <p class="form-note" id="form-note">这是静态演示表单，默认不会发送到后台。</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>North Harbor Studio Template</p>
+      <a href="#top">返回顶部</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

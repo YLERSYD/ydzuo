@@ -149,6 +149,14 @@ img {
   line-height: 1.8;
 }
 
+.profile-note {
+  max-width: 60ch;
+  margin: 18px 0 0;
+  color: var(--accent-dark);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
 .hero-actions {
   display: flex;
   gap: 14px;
@@ -306,6 +314,12 @@ img {
   gap: 18px;
 }
 
+.paper-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
 .info-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -317,6 +331,59 @@ img {
 .info-grid article,
 .service-list article {
   padding: 24px;
+}
+
+.detail-card {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 250, 244, 0.72);
+  backdrop-filter: blur(14px);
+}
+
+.card-label {
+  margin: 0 0 14px;
+  color: var(--accent-dark);
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.detail-card h3,
+.timeline-item h3 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.detail-card p,
+.timeline-item p,
+.case-body p,
+.contact-links a,
+.work-copy {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.tag-list,
+.contact-links {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag-list li {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(29, 26, 22, 0.12);
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
 }
 
 .info-grid h3,
@@ -348,6 +415,68 @@ img {
 .work-card h3 {
   margin: 8px 0 0;
   font-size: 1.55rem;
+}
+
+.work-copy {
+  margin-top: 12px;
+}
+
+.case-study {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 18px;
+}
+
+.case-body,
+.case-metrics article,
+.timeline-item {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 250, 244, 0.72);
+  backdrop-filter: blur(14px);
+}
+
+.case-body p:first-child,
+.contact-text {
+  margin-top: 0;
+}
+
+.case-metrics {
+  display: grid;
+  gap: 14px;
+}
+
+.case-metrics strong,
+.timeline-period {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+}
+
+.timeline {
+  display: grid;
+  gap: 16px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.contact-links {
+  display: grid;
+  gap: 10px;
+}
+
+.contact-links a {
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 26, 22, 0.16);
+  padding-bottom: 6px;
 }
 
 .contact-section {
@@ -412,7 +541,10 @@ img {
   .contact-section,
   .info-grid,
   .service-list,
-  .work-grid {
+  .work-grid,
+  .paper-list,
+  .case-study,
+  .timeline-item {
     grid-template-columns: 1fr;
   }
 
@@ -424,6 +556,10 @@ img {
   .site-footer {
     align-items: start;
     flex-direction: column;
+  }
+
+  .timeline-item {
+    gap: 10px;
   }
 }
 

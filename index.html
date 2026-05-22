@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YDZUO | Personal Portfolio</title>
-  <meta name="description" content="个人介绍主页模板，包含学术论文、参与项目、工作经历和案例展示，适合部署到 GitHub Pages。">
+  <title>YDZUO | Academic Homepage</title>
+  <meta name="description" content="简洁的学术主页模板，包含个人简介、论文列表、项目列表和作品集展示。">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,131 +19,78 @@
         <a href="#about">简介</a>
         <a href="#publications">论文</a>
         <a href="#projects">项目</a>
-        <a href="#experience">经历</a>
+        <a href="#portfolio">作品集</a>
         <a href="#contact">联系</a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Academic Portfolio</p>
-          <h1>研究、产品与真实落地之间的连接者</h1>
-          <p class="hero-text">
-            这是一个面向个人介绍的主页版本，适合展示研究方向、代表论文、项目经历与行业实践。
-            当前内容包含高质量示例结构，你只需要把姓名、单位、成果数量和具体经历替换成自己的真实信息，就可以作为正式个人站点使用。
-          </p>
-          <p class="profile-note">建议替换项：姓名、学校或公司、论文标题、项目名称、工作年限、邮箱与外部链接。</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#publications">查看论文</a>
-            <a class="button button-secondary" href="#case-study">代表案例</a>
+      <section class="hero" id="about">
+        <p class="eyebrow">Academic Homepage</p>
+        <h1>YDZUO</h1>
+        <p class="hero-text">
+          这里放一段简洁的个人介绍，建议控制在 3 到 4 行内，重点说明你的研究方向、所属机构和当前关注的问题。
+          学术主页最重要的是让访问者在几秒内知道你是谁、在做什么、有哪些代表成果。
+        </p>
+        <div class="hero-summary">
+          <div>
+            <span class="summary-label">研究方向</span>
+            <p>大模型应用、知识增强、数据智能</p>
           </div>
-          <ul class="hero-metrics">
-            <li>
-              <strong>8+</strong>
-              <span>论文与技术输出示例</span>
-            </li>
-            <li>
-              <strong>5</strong>
-              <span>重点项目版块</span>
-            </li>
-            <li>
-              <strong>1</strong>
-              <span>完整案例分析</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="hero-card">
-          <div class="status-row">
-            <span class="dot"></span>
-            <span>Open for Research & Product Collaboration</span>
+          <div>
+            <span class="summary-label">当前身份</span>
+            <p>这里替换为你的学校、实验室或公司</p>
           </div>
-          <div class="domain-preview">
-            <span>Profile:</span>
-            <strong>AI / Data / Applied Research</strong>
-          </div>
-          <div class="card-grid">
-            <article>
-              <span>01</span>
-              <h2>研究方向</h2>
-              <p>大模型应用、数据智能、知识系统、人机协同。</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h2>关注问题</h2>
-              <p>如何把方法创新转化为可复用、可部署、可衡量的产品能力。</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h2>合作方式</h2>
-              <p>科研合作、技术顾问、项目共建、产业解决方案设计。</p>
-            </article>
-            <article>
-              <span>04</span>
-              <h2>快速标签</h2>
-              <p>LLM、RAG、预测建模、数据产品、实验设计、交付落地。</p>
-            </article>
+          <div>
+            <span class="summary-label">外部链接</span>
+            <p>GitHub / Scholar / Email / CV</p>
           </div>
         </div>
       </section>
 
-      <section class="section" id="about">
+      <section class="section intro-section">
         <div class="section-heading">
-          <p class="eyebrow">About</p>
+          <p class="eyebrow">Profile</p>
           <h2>个人简介</h2>
         </div>
-        <div class="info-grid">
-          <article>
-            <h3>研究兴趣</h3>
-            <p>聚焦大模型增强系统、智能检索、知识工程与数据驱动决策，希望把前沿方法做成可持续演进的真实工具。</p>
-          </article>
-          <article>
-            <h3>能力结构</h3>
-            <p>兼顾论文阅读、实验设计、原型开发、指标评估与跨团队推进，适合连接研究和业务两端。</p>
-          </article>
-          <article>
-            <h3>个人定位</h3>
-            <p>如果你需要的是既能理解方法论、又能把方案真正落到系统和流程里的人，这个主页就是为此准备的。</p>
-          </article>
+        <div class="intro-grid">
+          <div class="intro-block">
+            <p>
+              这一部分建议写成标准学术主页摘要：介绍研究兴趣、方法侧专长，以及你希望解决的问题。
+              如果你同时参与产业项目，也可以用一句话说明自己如何把研究方法转化为实际系统。
+            </p>
+          </div>
+          <div class="intro-block">
+            <ul class="stack-list">
+              <li>研究关键词：LLM、RAG、知识系统、预测分析</li>
+              <li>常用方法：实验设计、评估框架、原型开发、系统部署</li>
+              <li>适合展示：个人主页、申请材料、合作介绍、学术名片</li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section class="section section-accent" id="publications">
+      <section class="section" id="publications">
         <div class="section-heading">
-          <p class="eyebrow">Selected Publications</p>
-          <h2>学术论文与研究输出</h2>
+          <p class="eyebrow">Publications</p>
+          <h2>论文列表</h2>
         </div>
-        <div class="paper-list">
-          <article class="detail-card">
-            <p class="card-label">示例论文 01</p>
+        <p class="section-note">推荐按“题目 / 作者 / 发表地点 / 简短说明”来组织。下面是简洁的示例样式。</p>
+        <div class="publication-list">
+          <article class="publication-item">
             <h3>面向复杂知识问答的检索增强推理框架</h3>
-            <p>围绕多跳检索、证据聚合与答案可解释性展开，强调在真实业务语料中的稳定表现与可观测评估。</p>
-            <ul class="tag-list">
-              <li>RAG</li>
-              <li>Knowledge QA</li>
-              <li>Evaluation</li>
-            </ul>
+            <p class="meta-row">作者信息占位 · 期刊或会议占位 · 2025</p>
+            <p>关注多跳检索、证据聚合和答案可解释性，适合替换为你的代表论文摘要。</p>
           </article>
-          <article class="detail-card">
-            <p class="card-label">示例论文 02</p>
+          <article class="publication-item">
             <h3>多模态科研数据对齐与可解释分析方法</h3>
-            <p>将文本、图像和结构化指标放入统一分析流程，降低数据清洗成本，提升研究复现与结果解读效率。</p>
-            <ul class="tag-list">
-              <li>Multimodal</li>
-              <li>Data Pipeline</li>
-              <li>Explainability</li>
-            </ul>
+            <p class="meta-row">作者信息占位 · 期刊或会议占位 · 2024</p>
+            <p>展示你在数据流程、方法设计和结果解读方面的研究积累。</p>
           </article>
-          <article class="detail-card">
-            <p class="card-label">示例论文 03</p>
-            <h3>时序预测模型在产业风控场景中的迁移与部署</h3>
-            <p>讨论模型如何从实验室指标走向业务指标，包括特征工程、模型监控、漂移预警和决策联动机制。</p>
-            <ul class="tag-list">
-              <li>Time Series</li>
-              <li>Risk Modeling</li>
-              <li>Deployment</li>
-            </ul>
+          <article class="publication-item">
+            <h3>时序预测模型在真实场景中的迁移与部署</h3>
+            <p class="meta-row">作者信息占位 · 期刊或会议占位 · 2023</p>
+            <p>适合用来呈现从实验结果到实际应用之间的工作能力。</p>
           </article>
         </div>
       </section>
@@ -151,118 +98,69 @@
       <section class="section" id="projects">
         <div class="section-heading">
           <p class="eyebrow">Projects</p>
-          <h2>参与项目</h2>
+          <h2>项目列表</h2>
         </div>
-        <div class="work-grid">
-          <article class="work-card work-card-tall">
-            <p>Project 01</p>
+        <div class="project-grid">
+          <article class="project-card">
             <h3>企业知识助手平台</h3>
-            <span class="work-copy">负责从需求拆解、数据接入到检索链路评估，推动知识问答系统从 Demo 进入可用版本。</span>
+            <p class="meta-row">角色：算法 / 系统设计 · 周期：2024</p>
+            <p>负责知识接入、检索链路设计与质量评估，推动问答系统从原型进入可用版本。</p>
           </article>
-          <article class="work-card">
-            <p>Project 02</p>
+          <article class="project-card">
             <h3>科研数据中台</h3>
-            <span class="work-copy">搭建统一数据处理和实验记录流程，减少重复清洗，提升协作透明度。</span>
+            <p class="meta-row">角色：研究工程 · 周期：2023</p>
+            <p>搭建统一的数据处理与实验记录流程，减少重复清洗并提高团队协作效率。</p>
           </article>
-          <article class="work-card">
-            <p>Project 03</p>
+          <article class="project-card">
             <h3>智能分析看板</h3>
-            <span class="work-copy">面向非技术用户设计分析视图，把复杂模型输出转化为可执行的业务判断。</span>
+            <p class="meta-row">角色：数据产品 · 周期：2022</p>
+            <p>将复杂模型结果转化为更易理解的分析视图，支持业务方直接使用。</p>
           </article>
         </div>
       </section>
 
-      <section class="section section-accent" id="case-study">
+      <section class="section" id="portfolio">
         <div class="section-heading">
-          <p class="eyebrow">Case Study</p>
-          <h2>代表案例：从论文方法到企业知识问答系统</h2>
+          <p class="eyebrow">Portfolio</p>
+          <h2>作品集展示</h2>
         </div>
-        <div class="case-study">
-          <div class="case-body">
-            <p>某组织需要把分散在制度文档、项目报告和专家经验中的知识整合成统一问答入口，但早期方案存在答案不稳定、引用不透明和维护成本高的问题。</p>
-            <p>我在这个案例中的工作重点，是把研究视角和交付视角放在同一个闭环里：先定义问题类型与评估指标，再重构数据切分、检索召回和答案生成流程，最后引入引用证据、反馈标注和版本对比机制。</p>
-            <p>结果是系统不再只是一个“能回答问题”的演示，而变成了一个可持续运营的知识服务模块。它支持持续补充数据、追踪回答质量，并能为后续产品化提供明确的优化路径。</p>
-          </div>
-          <div class="case-metrics">
-            <article>
-              <strong>3 阶段</strong>
-              <span>问题定义、系统重构、上线迭代</span>
-            </article>
-            <article>
-              <strong>4 类成果</strong>
-              <span>检索优化、证据引用、人工反馈、质量评估</span>
-            </article>
-            <article>
-              <strong>可替换</strong>
-              <span>这里可以替换成你的真实指标，如准确率、节省工时或用户覆盖量</span>
-            </article>
-          </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-card featured-card">
+            <p class="card-label">Featured Work</p>
+            <h3>知识问答系统案例</h3>
+            <p>展示一个完整作品，包括问题背景、方法设计、系统结构、结果表现和可视化截图。这个区块适合放你最能代表自己的项目。</p>
+          </article>
+          <article class="portfolio-card">
+            <p class="card-label">Demo</p>
+            <h3>数据分析仪表盘</h3>
+            <p>可以放界面截图、关键指标图或交互说明，强调你做过的实际产出。</p>
+          </article>
+          <article class="portfolio-card">
+            <p class="card-label">Writing Sample</p>
+            <h3>论文或技术报告样例</h3>
+            <p>适合展示你的写作、表达和结构化整理能力，也可以作为作品集的一部分。</p>
+          </article>
         </div>
       </section>
 
-      <section class="section" id="experience">
+      <section class="section" id="contact">
         <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2>工作经历</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-period">2024 - 至今</div>
-            <div>
-              <h3>高级算法/数据产品方向示例职位</h3>
-              <p>负责研究原型到业务系统的落地，包括模型方案设计、实验评估、跨团队协同和结果复盘。</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-period">2022 - 2024</div>
-            <div>
-              <h3>研究工程师示例职位</h3>
-              <p>聚焦数据处理、特征构建、预测建模和可解释分析，参与多个内部平台和面向客户的项目交付。</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-period">更早阶段</div>
-            <div>
-              <h3>学术训练与项目实践</h3>
-              <p>积累论文阅读、实验设计、编程实现和协作研究经验，为后续的系统化工作打下基础。</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact">
-        <div>
           <p class="eyebrow">Contact</p>
-          <h2>联系与外部资料</h2>
-          <p class="hero-text contact-text">建议把这里替换成你的真实邮箱、GitHub、Google Scholar、LinkedIn、简历下载地址或机构主页链接。</p>
+          <h2>联系</h2>
+        </div>
+        <div class="contact-panel">
+          <p>将这里替换成你的真实联系方式和外部资料链接，例如邮箱、GitHub、Google Scholar、LinkedIn 或简历地址。</p>
           <ul class="contact-links">
             <li><a href="mailto:name@example.com">name@example.com</a></li>
             <li><a href="https://github.com/YLERSYD">GitHub / YLERSYD</a></li>
             <li><a href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar</a></li>
-            <li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
           </ul>
         </div>
-        <form class="contact-card" id="demo-form">
-          <label>
-            姓名
-            <input type="text" name="name" placeholder="例如：张三 / YDZUO">
-          </label>
-          <label>
-            机构或公司
-            <input type="text" name="email" placeholder="例如：某大学 / 某研究院 / 某科技公司">
-          </label>
-          <label>
-            一句话介绍
-            <textarea name="message" rows="4" placeholder="例如：研究方向、擅长问题、合作意向，或一段更正式的自我介绍"></textarea>
-          </label>
-          <button class="button button-primary" type="submit">生成预览提示</button>
-          <p class="form-note" id="form-note">这是静态预览卡片，用于演示你可以如何组织主页上的自我介绍信息。</p>
-        </form>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>YDZUO Personal Portfolio Template</p>
+      <p>YDZUO Academic Homepage Template</p>
       <a href="#top">返回顶部</a>
     </footer>
   </div>
